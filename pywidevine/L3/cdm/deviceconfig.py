@@ -10,7 +10,27 @@ device_android_generic = {
     'send_key_control_nonce': True
 }
 
-devices_available = [device_android_generic]
+device_cvte_aml972 = {
+    'name': 'cvte_aml972',
+    'description': 'cvte_aml972 custom cdm',
+    'security_level': 3,
+    'session_id_type': 'android',
+    'private_key_available': True,
+    'vmp': False,
+    'send_key_control_nonce': True
+}
+
+device_mediatek_smart_tv = {
+    'name': 'mediatek_smart_tv',
+    'description': 'mediatek_smart_tv custom cdm',
+    'security_level': 3,
+    'session_id_type': 'android',
+    'private_key_available': True,
+    'vmp': False,
+    'send_key_control_nonce': True
+}
+
+devices_available = [device_android_generic, device_cvte_aml972, device_mediatek_smart_tv]
 
 FILES_FOLDER = 'devices'
 
