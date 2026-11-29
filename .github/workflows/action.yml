@@ -34,7 +34,7 @@ jobs:
       
       - name: Commit and push changes
         run: |
-          git add star.txt taken.txt
+          git add star.txt taken.txt star-json.txt
           git fetch origin main
           git reset --soft origin/main
           if git diff --cached --quiet; then
